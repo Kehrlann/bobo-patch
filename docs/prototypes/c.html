@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototype C - Galerie | Bobo Patch</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:ital,wght@0,300;0,400;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Block Berthold";src:url("../fonts/blockberthold.otf") format("opentype")}
+*{box-sizing:border-box}
+body{margin:0;font-family:Manrope,sans-serif;color:#111;line-height:1.6;background:#fff}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;background:#fffe;backdrop-filter:blur(8px);display:flex;justify-content:space-between;align-items:center;padding:.6rem 2rem;z-index:5}
+header img{height:50px}
+nav{display:flex;gap:1.5rem;font-size:.9rem;text-transform:uppercase;letter-spacing:.08em}
+.title{text-align:center;padding:5rem 1rem 3rem}
+.title h1{font-family:"Block Berthold",Manrope;font-weight:normal;font-size:clamp(3rem,10vw,8rem);line-height:1;margin:0;color:#8a55c9}
+.title p{font-style:italic;font-size:1.2rem;max-width:34rem;margin:1rem auto 0}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:260px;gap:.5rem;padding:0 .5rem}
+.mosaic a{position:relative;overflow:hidden;background:#333 center/cover;display:flex;align-items:flex-end;padding:1rem;color:#fff;font-weight:800;font-size:1.6rem}
+.mosaic a::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(0,0,0,.6));opacity:0;transition:.3s}
+.mosaic a:hover::before{opacity:1}
+.mosaic span{position:relative;opacity:0;transition:.3s}
+.mosaic a:hover span{opacity:1}
+.big{grid-column:span 2;grid-row:span 2}
+.wide{grid-column:span 2}
+.text{max-width:46rem;margin:0 auto;padding:5rem 2rem;text-align:center}
+.text h2{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:800;margin:0 0 1rem}
+.cta{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;padding:0 2rem 5rem}
+.cta a{padding:1rem 2rem;border:2px solid #111;border-radius:4px;font-weight:800}
+.cta a:first-child{background:#cea8f0;border-color:#cea8f0}
+.cta a:hover{background:#111;color:#fff;border-color:#111}
+footer{background:#111;color:#fff;padding:3rem 2rem;text-align:center;font-size:.9rem}
+@media(max-width:768px){.mosaic{grid-template-columns:repeat(2,1fr);grid-auto-rows:180px}nav{display:none}}
+</style></head><body>
+<header><a href="c.html"><img src="../img/logo-bobopatch-bg.png" alt="Bobo Patch"></a>
+<nav><a href="#">Remaillage</a><a href="#">Ateliers</a><a href="#">À propos</a><a href="#">Contact</a></nav></header>
+<section class="title"><h1>Bobo Patch</h1><p>Des réparations textiles pour garder vos vêtements préférés plus longtemps.</p></section>
+<section class="mosaic">
+<a class="big" href="#" style="background-image:url(../img/photo-accueil.png)"><span>Reprisage</span></a>
+<a href="#" style="background-image:url(../img/3_remaillage.jpg)"><span>Remaillage</span></a>
+<a href="#" style="background-image:url(../img/1_jean.jpg)"><span>Patchs</span></a>
+<a class="wide" href="#" style="background-image:url(../img/reparation-visible.jpg)"><span>Réparation visible</span></a>
+<a class="wide" href="#" style="background-image:url(../img/4_tshirt.jpg)"><span>Ateliers</span></a>
+<a class="wide" href="#" style="background-image:url(../img/reparation-invisible.jpg)"><span>Réparation discrète</span></a>
+</section>
+<section class="text"><h2>Pourquoi jeter quand on peut réparer ?</h2>
+<p>Donnez une seconde vie à vos vêtements, et prenez soin de ce que vous aimez. À la main ou à la machine, de manière discrète ou tape-à-l'œil, toutes les manières sont bonnes pour y ramener de la joie.</p></section>
+<div class="cta"><a href="#">Demander un devis</a><a href="#">Voir les ateliers</a><a href="../bobopatch-prix-oct2025.pdf">Guide des prix (pdf)</a></div>
+<footer>13 rue Santeuil, Paris 5 · Lu-Ma-Je-Ve, 9h-16h, sur rendez-vous<br>virginie@bobopatch.fr · 06 52 79 34 75 · <a href="https://www.instagram.com/virginie_reparation/">@virginie_reparation</a></footer>
+</body></html>

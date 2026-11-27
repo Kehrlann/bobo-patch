@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototype A - Hero plein écran | Bobo Patch</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:ital,wght@0,300;0,400;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Block Berthold";src:url("../fonts/blockberthold.otf") format("opentype")}
+*{box-sizing:border-box}
+body{margin:0;font-family:Manrope,sans-serif;color:#111;line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:1rem 2rem;z-index:2}
+header img{height:70px}
+nav{display:flex;gap:1.5rem;font-weight:400}
+nav a{color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+.hero{min-height:100vh;background:linear-gradient(rgba(20,10,40,.15),rgba(20,10,40,.55)),url("../img/photo-accueil.png") center/cover;display:flex;flex-direction:column;justify-content:flex-end;padding:3rem 2rem 4rem;color:#fff}
+.hero h1{font-family:"Block Berthold",Manrope;font-weight:normal;font-size:clamp(2.5rem,7vw,5.5rem);line-height:1.05;margin:0;max-width:14ch}
+.hero p{font-style:italic;font-size:1.2rem;margin:1rem 0 0}
+.intro{max-width:60rem;margin:0 auto;padding:4rem 2rem;border-bottom:1px solid #ddd}
+.intro h2{font-size:clamp(1.8rem,4vw,3rem);margin:0 0 1rem;font-weight:800}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:.5rem;padding:4rem 2rem;max-width:72rem;margin:0 auto}
+.card{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:4px;display:flex;align-items:flex-end;padding:1.5rem;color:#fff;background:#333 center/cover}
+.card::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(0,0,0,.65))}
+.card h3{position:relative;margin:0;font-size:2rem;line-height:1.1;font-weight:800}
+.card:hover{filter:brightness(1.08)}
+.avis{background:#f3e9fb;padding:4rem 2rem}
+.avis div{max-width:60rem;margin:0 auto}
+.avis h2{font-weight:800;font-size:2rem}
+.avis blockquote{margin:1.5rem 0;font-style:italic}
+footer{padding:3rem 2rem;text-align:center;background:#cea8f0}
+footer img{height:80px}
+footer p{margin:.5rem 0}
+</style></head><body>
+<header><a href="a.html"><img src="../img/logo-bobopatch-bg.png" alt="Bobo Patch"></a>
+<nav><a href="#">Accueil</a><a href="#">Remaillage</a><a href="#">Ateliers</a><a href="#">À propos</a><a href="#">Contact</a></nav></header>
+<section class="hero"><h1>Réparer. Embellir. Durer.</h1><p>Des réparations textiles pour garder vos vêtements préférés plus longtemps.</p></section>
+<section class="intro"><h2>Atelier de réparation textile à Paris</h2>
+<p>Reprisage, remaillage et patchs : à la main ou à la machine, de manière discrète ou tape-à-l'œil, toutes les manières sont bonnes pour renforcer le vêtement et y ramener de la joie.</p></section>
+<section class="cards">
+<a class="card" href="#" style="background-image:url(../img/3_remaillage.jpg)"><h3>Le remaillage</h3></a>
+<a class="card" href="#" style="background-image:url(../img/reparation-visible.jpg)"><h3>La réparation visible</h3></a>
+<a class="card" href="#" style="background-image:url(../img/4_tshirt.jpg)"><h3>Ateliers</h3></a>
+</section>
+<section class="avis"><div><h2>Vos retours !</h2>
+<blockquote>« Un travail minutieux, et mon pull préféré est comme neuf. » — Prénom N.</blockquote>
+<blockquote>« Super contact, super boulot, je recommande ! » — Prénom N.</blockquote></div></section>
+<footer><img src="../img/logo-bobopatch-bg.png" alt=""><p>13 rue Santeuil, Paris 5 · Lu-Ma-Je-Ve, 9h-16h, sur rendez-vous</p><p>virginie@bobopatch.fr · 06 52 79 34 75 · <a href="https://www.instagram.com/virginie_reparation/">Instagram</a></p></footer>
+</body></html>

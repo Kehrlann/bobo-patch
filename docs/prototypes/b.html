@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototype B - Éditorial lilas | Bobo Patch</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:ital,wght@0,300;0,400;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Block Berthold";src:url("../fonts/blockberthold.otf") format("opentype")}
+*{box-sizing:border-box}
+:root{--lilas:#cea8f0;--creme:#fbfaf3;--encre:#2b1b4a}
+body{margin:0;font-family:Manrope,sans-serif;color:#111;background:var(--creme);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{display:flex;justify-content:space-between;align-items:center;padding:1rem 2rem;border-bottom:1px solid #0001}
+header img{height:60px}
+nav{display:flex;gap:1.5rem;font-size:.95rem}
+nav a:hover{text-decoration:underline;text-decoration-color:var(--lilas);text-underline-offset:6px;text-decoration-thickness:3px}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:80vh}
+.hero .txt{display:flex;flex-direction:column;justify-content:center;padding:3rem 4rem}
+.hero h1{font-family:"Block Berthold",Manrope;font-weight:normal;font-size:clamp(2.5rem,5vw,4.5rem);line-height:1.05;margin:0 0 1rem;color:var(--encre)}
+.btn{display:inline-block;margin-top:1.5rem;padding:.9rem 1.6rem;background:var(--lilas);border-radius:999px;font-weight:800;width:fit-content}
+.btn:hover{background:#dbb9fb}
+.hero .img{background:url("../img/photo-accueil.png") center/cover}
+.rows{max-width:70rem;margin:0 auto;padding:4rem 2rem}
+.row{display:grid;grid-template-columns:1fr 2fr auto;gap:2rem;align-items:center;padding:2rem 0;border-top:1px solid #0002}
+.row:last-child{border-bottom:1px solid #0002}
+.row b{font-size:.9rem;color:#686868}
+.row h3{margin:0;font-size:clamp(1.6rem,3vw,2.5rem);font-weight:800}
+.row img{width:140px;height:100px;object-fit:cover;border-radius:50px;transition:.3s}
+.row:hover img{transform:rotate(-4deg) scale(1.08)}
+.row:hover h3{color:#8a55c9}
+.about{background:var(--lilas);padding:4rem 2rem}
+.about div{max-width:50rem;margin:0 auto;text-align:center}
+.about h2{font-family:"Block Berthold",Manrope;font-weight:normal;font-size:2.5rem;margin:0 0 1rem}
+footer{padding:2rem;text-align:center;font-size:.9rem}
+@media(max-width:768px){.hero{grid-template-columns:1fr}.hero .img{min-height:300px;order:-1}.hero .txt{padding:2rem}.row{grid-template-columns:1fr auto}.row b{display:none}}
+</style></head><body>
+<header><a href="b.html"><img src="../img/logo-bobopatch-bg.png" alt="Bobo Patch"></a>
+<nav><a href="#">Accueil</a><a href="#">Remaillage</a><a href="#">Ateliers</a><a href="#">À propos</a><a href="#">Contact</a></nav></header>
+<section class="hero"><div class="txt"><h1>Pourquoi jeter quand on peut réparer ?</h1>
+<p>Donnez une seconde vie à vos vêtements, et prenez soin de ce que vous aimez. Reprisage, remaillage et patchs, discrets ou colorés.</p>
+<a class="btn" href="#">Demander un devis</a></div><div class="img"></div></section>
+<section class="rows">
+<a class="row" href="#"><b>01</b><h3>Le remaillage</h3><img src="../img/3_remaillage.jpg" alt=""></a>
+<a class="row" href="#"><b>02</b><h3>La réparation visible</h3><img src="../img/reparation-visible.jpg" alt=""></a>
+<a class="row" href="#"><b>03</b><h3>Ateliers et formations</h3><img src="../img/4_tshirt.jpg" alt=""></a>
+</section>
+<section class="about"><div><h2>À propos</h2><p>Je suis Virginie Beernaert, et j'ai créé Bobopatch en 2024 pour permettre à des personnes qui ne cousent pas de faire durer leurs vêtements dans le temps. Que vous aimiez votre vêtement réparé est ce qui me tient à cœur.</p></div></section>
+<footer>13 rue Santeuil, Paris 5 · virginie@bobopatch.fr · 06 52 79 34 75 · <a href="https://www.instagram.com/virginie_reparation/">@virginie_reparation</a></footer>
+</body></html>

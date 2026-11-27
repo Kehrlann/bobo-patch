@@ -8,396 +8,67 @@
     <link rel="icon" sizes="32x32" href="https://bobopatch.fr/img/favicon/favicon-32x32.png">
     <link rel="icon" sizes="16x16" href="https://bobopatch.fr/img/favicon/favicon-16x16.png">
     <link rel="manifest" href="/site.webmanifest">
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:ital,wght@0,300;0,400;0,800;1,400&display=swap" rel="stylesheet">
     <title>Bobo Patch - Réparation textile, couture et création</title>
-
-    <style>
-        @font-face {
-            font-family: "Block Berthold";
-            src: local("Block Berthold"),
-            url("fonts/blockberthold.otf") format("opentype")
-        }
-
-        h1, h2, h3, h4 {
-            font-family: "Block Berthold", sans-serif;
-            font-weight: normal;
-        }
-
-        body {
-            margin: 0;
-            line-height: 1.5rem;
-            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-        }
-
-        h1 {
-            line-height: 1.25em;
-        }
-
-        a {
-            color: #cea8f0;
-            cursor: pointer;
-            font-weight: bold;
-            text-decoration: none;
-
-            &:hover {
-                color: #dbb9fb;
-            }
-        }
-
-
-        img {
-            &.cover {
-                max-width: 100%;
-                max-height: 400px;
-                object-fit: contain;
-            }
-
-            &.rounded {
-                border-radius: 20px;
-            }
-        }
-
-        table {
-            width: 100%;
-
-            & th {
-                text-align: left;
-            }
-        }
-
-        hr {
-            border: 0;
-            border-top: 4px dashed #cea8f0;
-        }
-
-        .justify {
-            text-align: justify;
-        }
-
-        .center {
-            text-align: center;
-        }
-
-        .column {
-            display: flex;
-            flex-flow: column;
-            justify-content: center;
-            align-items: start;
-        }
-
-        .row-mobile-column {
-            display: flex;
-            flex-flow: row;
-            align-items: center;
-            gap: 2rem;
-
-            &.align-top {
-                align-items: start;
-            }
-
-            @media (max-width: 768px) {
-                flex-flow: column;
-            }
-
-            & > * {
-                flex: 1 1;
-                min-width: 200px;
-            }
-
-            &.mobile-reverse {
-                @media (max-width: 478px) {
-                    flex-direction: column-reverse;
-                }
-            }
-        }
-
-
-        #banner {
-            background-color: #cea8f0;
-            height: 120px;
-
-            #banner-content {
-                padding: 10px;
-                max-width: 60rem;
-                margin: 0 auto;
-                display: flex;
-                flex-flow: row;
-                align-items: center;
-
-                & > img {
-                    height: 100px;
-                    @media (max-width: 478px) {
-                        height: auto;
-                        width: 100px;
-                    }
-
-                }
-
-                & > nav {
-                    margin-right: 20px;
-                    margin-left: 2rem;
-                    font-size: 2.5rem;
-                    line-height: 2.5rem;
-                    font-family: "Block Berthold", sans-serif;
-                    @media (max-width: 478px) {
-                        font-size: 2rem;
-                        line-height: 2rem;
-                    }
-                }
-
-            }
-
-        }
-
-        #content {
-            margin: 2rem auto;
-            max-width: 60rem;
-            padding: 1rem;
-        }
-
-        button, [role=button] {
-            text-decoration: none;
-            color: black;
-            font-weight: normal;
-            font-size: 1.2rem;
-            padding: .8rem 1.5rem;
-            background-color: #cea8f0;
-            border: none;
-            border-radius: 5px;
-            margin-top: 1rem;
-            cursor: pointer;
-
-            &:hover {
-                background-color: #dbb9fb;
-                color: black;
-            }
-        }
-
-        #guide-des-prix {
-            margin: 5px auto;
-        }
-
-        #portrait {
-            max-height: 400px;
-            margin: auto 0;
-            object-fit: contain;
-        }
-
-        #bonus-reparation {
-            max-width: 300px;
-            margin: auto;
-        }
-
-        #contact-form {
-            gap: 0.5rem;
-            width: 100%;
-
-            & label {
-                margin-top: 0.5rem;
-                font-weight: bold;
-            }
-
-
-            & input,
-            & textarea {
-                padding: 0.5rem;
-                border: 2px solid #cea8f0;
-                border-radius: 5px;
-                font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-                font-size: 16px;
-                line-height: 1.5rem;
-                min-width: 300px;
-
-                &:focus {
-                    outline: none;
-                    border-color: #dbb9fb;
-                }
-
-                &:invalid:not(:focus):not(:placeholder-shown) {
-                    border-color: #e74c3c;
-                }
-
-                &:user-invalid {
-                    border-color: #e74c3c;
-                }
-            }
-
-            & button {
-                font-size: 1.2rem;
-                padding: .8rem 1.5rem;
-                background-color: #cea8f0;
-                border: none;
-                border-radius: 5px;
-                margin-top: 1rem;
-                cursor: pointer;
-
-                &:hover {
-                    background-color: #dbb9fb;
-                }
-            }
-
-        }
-
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div id="container">
-    <div id="banner" aria-hidden=true>
-        <div id="banner-content">
-            <img src="img/logo-bobopatch-bg.png" alt="Logo Bobopatch"/>
-            <nav>Réparation textile & retouche</nav>
+<header class="site">
+    <a href="index.html"><img src="img/logo-bobopatch-bg.png" alt="Bobo Patch"/></a>
+    <nav><a href="index.html" aria-current="page">Accueil</a><a href="remaillage.html">Remaillage</a><a href="reparation-visible.html">Réparation visible</a><a href="ateliers.html">Ateliers</a></nav>
+</header>
+<section class="hero">
+    <div class="txt">
+        <h1>Pourquoi jeter quand on peut réparer ?</h1>
+        <p>Donnez une seconde vie à vos vêtements et prenez soin de ce que vous aimez.</p>
+        <p>Reprisage, remaillage et patchs. J'utilise des techniques traditionnelles pour réparer vos vêtements de manière discrète ou créative.</p>
+        <a class="btn" href="#contact">Demander un devis</a>
+    </div>
+    <div class="img" role="img" aria-label="Pull bleu marine avec une réparation rayée"></div>
+</section>
+<section class="section rows">
+    <a class="row" href="remaillage.html"><b>01</b><h3>Remaillage</h3><img src="img/3_remaillage.jpg" alt="Remaillage, avant et après"></a>
+    <a class="row" href="reparation-visible.html"><b>02</b><h3>Réparation visible</h3><img src="img/reparation-visible.jpg" alt="Patch sashiko sur un jean"></a>
+    <a class="row" href="ateliers.html"><b>03</b><h3>Ateliers</h3><img src="img/4_tshirt.jpg" alt="Réparation d'un t-shirt, avant et après"></a>
+</section>
+<section class="band" id="a-propos">
+    <div class="section">
+        <img class="portrait" src="img/portrait.jpg" alt="Portrait de Virginie Beernaert"/>
+        <h2>À propos</h2>
+        <p class="justify">Je suis Virginie Beernaert, et j'ai créé Bobopatch en 2024 pour permettre à des personnes qui ne cousent pas de faire durer leurs vêtements dans le temps. Que vous aimiez votre vêtement réparé est ce qui me tient à cœur.</p>
+    </div>
+</section>
+<section class="section" id="contact">
+    <div class="contact">
+        <div>
+            <h2>Contact</h2>
+            <p><b>✉️ Email:</b> virginie@bobopatch.fr</p>
+            <p><b>📍 Adresse:</b> 13 rue Santeuil, Paris 5</p>
+            <p><b>📱 Téléphone:</b> 06 52 79 34 75</p>
+            <p><b>🕐 Horaires:</b> Lu-Ma-Me-Je-Ve, sur rendez-vous</p>
+            <p><b>📸 Insta:</b> <a href="https://www.instagram.com/virginie_reparation/" target="_blank" rel="noopener">@virginie_reparation</a></p>
+        </div>
+        <div>
+            <h2>Demande de devis</h2>
+            <p class="justify">Vous pouvez m'envoyer votre demande de réparation par mail avec des photos du vêtement et des trous, ou bien compléter le formulaire ci-dessous.</p>
+            <p class="justify">Je vous recontacte afin de vous proposer une première estimation et un rendez-vous.</p>
+            <form action="https://formspree.io/f/xwpwvrvv" method="POST" id="contact-form">
+                <label for="contact-nom">Votre nom:</label>
+                <input type="text" placeholder="Madame Mérinos" name="contact-nom" id="contact-nom" required/>
+                <label for="contact-email">Votre email:</label>
+                <input type="email" placeholder="merinos@exemple.com" name="contact-email" id="contact-email" required/>
+                <label for="contact-description">Description:</label>
+                <textarea name="contact-description" id="contact-description" rows="3"
+                          placeholder="Coude troué sur un pull" required></textarea>
+                <button type="submit">Envoyer</button>
+            </form>
         </div>
     </div>
-    <div id="content">
-        <div class="row-mobile-column">
-            <div class="column">
-                <h2>Pourquoi jeter quand on peut réparer ?</h2>
-                <p class="justify">
-                    Donnez une seconde vie à vos vêtements, et prenez soin de ce que vous aimez.
-                </p>
-                <p class="justify">
-                    Reprisage, remaillage et patchs:
-                    <br>
-                    À la main ou à la machine, de manière discrète ou tape-à-l'oeil,
-                    toutes les manières sont bonnes pour renforcer le vêtement et y
-                    ramener de la joie.
-                </p>
-            </div>
-            <div class="center">
-                <img class="cover rounded" src="img/photo-accueil-rect.png" alt="TODO"/>
-            </div>
-        </div>
-        <br>
-        <hr/>
-        <br>
-        <div class="row-mobile-column">
-            <div class="column">
-                <h2>Réparation discrète ou fantaisie</h2>
-                <p class="justify">
-                    Si vous souhaitez une réparation très peu visible, suivant le type de
-                    vêtement, je peux vous proposer: reprisage machine ou main avec fil
-                    coordonné, pose de patch ton sur ton, remaillage avec la laine du pull...
-                </p>
-                <p class="justify">
-                    Team créatif·ve, je vous porpose des patchs de couleur, des broderies
-                    façon sashiko, des reprisages à motifs...
-                </p>
-
-            </div>
-            <div class="center">
-                <img class="cover rounded" src="img/reparation-invisible.jpg" alt="TODO"/>
-            </div>
-        </div>
-        <br>
-        <br>
-        <div class="row-mobile-column">
-            <div class="center">
-                <img class="cover rounded" src="img/reparation-visible.jpg" alt="TODO"/>
-            </div>
-            <div class="column">
-                <h2>
-                    Quelques exemples de prix:
-                </h2>
-                <table>
-                    <tbody>
-                    <tr>
-                        <td>Couture défaite</td>
-                        <td>À partir de 12€*</td>
-                    </tr>
-                    <tr>
-                        <td>Pose de patch</td>
-                        <td>À partir de 22€*</td>
-                    </tr>
-                    <tr>
-                        <td>Remaillage</td>
-                        <td>À partir de 30€*</td>
-                    </tr>
-                    <tr>
-                        <td>Changement de zip</td>
-                        <td>À partir de 33€**</td>
-                    </tr>
-                    <tr>
-                        <td>Poignets, cols, ...</td>
-                        <td>Sur devis</td>
-                    </tr>
-                    <tr>
-                        <td>...</td>
-                        <td>...</td>
-                    </tr>
-                    </tbody>
-                </table>
-                <p>
-                    <i>* Bonus réparation 6 à 8€</i>
-                    <br>
-                    <i>** Bonus réparation 15€</i>
-                </p>
-                <a href="bobopatch-prix-oct2025.pdf" download="bobopatch-prix-oct2025.pdf" id="guide-des-prix"
-                   role="button">Guide des prix (pdf)</a>
-            </div>
-        </div>
-        <br>
-        <hr>
-        <div class="row-mobile-column align-top">
-            <div class="column">
-                <h2>Contact</h2>
-                <p class="justify">
-                    <b>✉️ Email:</b> <span>virginie@bobopatch.fr</span>
-                    <br>
-                    <b>📍 Adresse:</b> <span>13 rue Santeuil, Paris 5</span>
-                    <br>
-                    <b>📱 Téléphone:</b> <span>06 52 79 34 75</span>
-                    <br>
-                    <b>🕐 Horaires:</b> <span>Lu-Ma-Je-Ve, 9h-16h, sur rendez-vous</span>
-                    <br>
-                    <b>📸 Insta:</b> <a href="https://www.instagram.com/virginie_reparation/" target="_blank"
-                                       rel="noopener">@virginie_reparation</a>
-                </p>
-                <img id="bonus-reparation" src="img/bonus-reparation.png" alt="TODO"/>
-            </div>
-            <div class="column">
-                <h2>Demande de devis</h2>
-                <p class="justify">S'il s'agit d'une demande de réparation, merci de préciser le type de vêtement,
-                    le problème (trou, déchirure, tache, zip cassé, ...), ainsi que la zone où il
-                    se situe.
-                </p>
-                <form action="https://formspree.io/f/xwpwvrvv" method="POST" class="column" id="contact-form">
-                    <label for="contact-nom">Votre nom:</label>
-                    <input type="text" placeholder="Madame Dupont" name="contact-nom" id="contact-nom" required/>
-                    <label for="contact-email">Votre email:</label>
-                    <input type="email" placeholder="dupont@example.com" name="contact-email" id="contact-email"
-                           required/>
-                    <label for="contact-description">Description:</label>
-                    <textarea name="contact-description" id="contact-description" rows="3"
-                              placeholder="Genou troué sur un jean, 2cm de diamètre" required></textarea>
-                    <button type="submit">Envoyer</button>
-                </form>
-
-            </div>
-        </div>
-        <br>
-        <br>
-
-        <div class="row-mobile-column mobile-reverse">
-            <div class="center">
-                <img class="cover rounded" id="portrait" src="img/portrait.jpg" alt="TODO"/>
-            </div>
-
-            <div>
-                <h2>À propos</h2>
-                <p class="justify">
-                    Je suis Virginie Beernaert, et j'ai créé Bobopatch en 2024, pour permettre à des
-                    personnes qui ne cousent pas de faire durer leurs vêtements dans le temps. Titulaire
-                    du CAP métiers de la mode et vêtement flou, je me suis formée et continue de me former
-                    à des techniques de réparation auprès de personnes expertes dans le domaine.
-                    <br>
-                    <br>
-                    Mon but est de vous proposer la réparation la plus durable possible et la plus conforme
-                    à vos goûts, selon que vous vouliez qu'elle soit visible et remarquée ou au contraire,
-                    très discrète. Que vous aimiez votre vêtement réparé est ce qui me tient à coeur.
-                </p>
-            </div>
-        </div>
-    </div>
-</div>
+</section>
+<footer class="site">
+    13 rue Santeuil, Paris 5 · virginie@bobopatch.fr · 06 52 79 34 75 ·
+    <a href="https://www.instagram.com/virginie_reparation/" target="_blank" rel="noopener">@virginie_reparation</a>
+</footer>
 </body>
 </html>
