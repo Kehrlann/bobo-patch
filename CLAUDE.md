@@ -21,6 +21,8 @@ Puis ouvrir http://localhost:8000 (rafraîchir la page après chaque modificatio
 
 Quand l'utilisateur dit « sauvegarde » (ou « sauvegarder »), fais un commit git des changements en cours.
 
+Les commits ne doivent **pas** contenir de ligne `Co-Authored-By` (pas de co-auteur ajouté).
+
 ## Instructions pour créer le site
 
 <!-- À compléter -->
