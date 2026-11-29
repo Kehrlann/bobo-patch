@@ -154,3 +154,10 @@ footer.site a { font-weight: 800; }
 @media (max-width: 800px) { .galerie { grid-template-columns: 1fr; } }
 
 .btn.centre { display: block; margin-left: auto; margin-right: auto; text-align: center; }
+
+/* Mosaïque de reprisages : photos en cadrage complet */
+.texte-reprisage { grid-template-columns: 1fr; max-width: 46rem; }
+.mosaique { columns: 3; column-gap: .8rem; margin-bottom: 3rem; }
+.mosaique figure { margin: 0 0 .8rem; break-inside: avoid; overflow: hidden; border-radius: 20px; }
+.mosaique img { width: 100%; height: auto; display: block; }
+@media (max-width: 800px) { .mosaique { columns: 2; } }
