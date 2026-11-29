@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Manrope:ital,wght@0,300;0,400;0,800;1,400&display=swap" rel="stylesheet">
     <title>Bobo Patch - Réparation textile, couture et création</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=25">
 </head>
 <body>
 <header class="site">
@@ -67,8 +67,31 @@
     </div>
 </section>
 <footer class="site">
-    13 rue Santeuil, Paris 5 · virginie@bobopatch.fr · 06 52 79 34 75 ·
-    <a href="https://www.instagram.com/virginie_reparation/" target="_blank" rel="noopener">@virginie_reparation</a>
+<div class="footer-insta" id="instagram">
+    <h2>Suivre mon actualité</h2>
+    <div class="carousel">
+        <button type="button" class="carousel-btn prev" aria-label="Publications précédentes">&#8249;</button>
+        <div class="carousel-track">
+            <a class="insta-post" href="https://www.instagram.com/p/DSLmofWlxTP/" target="_blank" rel="noopener"><img src="img/instagram-epingle.jpg" alt="Un pull troué, des options de réparations"/></a>
+            <a class="insta-post" href="https://www.instagram.com/p/DgLgYEAyudE/" target="_blank" rel="noopener"><img src="https://hop.behold.pictures/eyJ1IjoiR3hUUHg4ZHB5N1JjcmZtODh2ckdDNzAyUVlvMSIsImYiOiJvZ3ZKbVhWZ0Fxd2sxelhKMkNncyIsInAiOiIxODE5NzIyNDM3MjQwNTYzNSIsImgiOiIxZmQxbHJoIn0.jpg?class=squareMedium" alt="En décembre" loading="lazy"/></a>
+            <a class="insta-post" href="https://www.instagram.com/p/Df2XdCajh-r/" target="_blank" rel="noopener"><img src="https://hop.behold.pictures/eyJ1IjoiR3hUUHg4ZHB5N1JjcmZtODh2ckdDNzAyUVlvMSIsImYiOiJvZ3ZKbVhWZ0Fxd2sxelhKMkNncyIsInAiOiIxODA4OTg0NDE5NzMxOTQzMiIsImgiOiIxYTBheW0zIn0.jpg?class=squareMedium" alt="Demande d'estimation : envoyez un mail avec photos du vêtement et des trous" loading="lazy"/></a>
+            <a class="insta-post" href="https://www.instagram.com/p/DfDTxy6y6DN/" target="_blank" rel="noopener"><img src="https://hop.behold.pictures/eyJ1IjoiR3hUUHg4ZHB5N1JjcmZtODh2ckdDNzAyUVlvMSIsImYiOiJvZ3ZKbVhWZ0Fxd2sxelhKMkNncyIsInAiOiIxODEyMjU4MjE3MDk5MDcxNyIsImgiOiJzeWNnajgifQ.jpg?class=squareMedium" alt="Ateliers reprisage et remaillage programmés en novembre" loading="lazy"/></a>
+            <a class="insta-post" href="https://www.instagram.com/p/DezZSDUFyZk/" target="_blank" rel="noopener"><img src="https://hop.behold.pictures/eyJ1IjoiR3hUUHg4ZHB5N1JjcmZtODh2ckdDNzAyUVlvMSIsImYiOiJvZ3ZKbVhWZ0Fxd2sxelhKMkNncyIsInAiOiIxODAxMTQxOTkxMTAwMzQ4NiIsImgiOiIycDFocmUifQ.jpg?class=squareMedium" alt="Symphonie en violet" loading="lazy"/></a>
+            <a class="insta-post" href="https://www.instagram.com/p/DdfyQksF7D9/" target="_blank" rel="noopener"><img src="https://hop.behold.pictures/eyJ1IjoiR3hUUHg4ZHB5N1JjcmZtODh2ckdDNzAyUVlvMSIsImYiOiJvZ3ZKbVhWZ0Fxd2sxelhKMkNncyIsInAiOiIxODExNjg5NDMyNjk4NTUyNyIsImgiOiIxamJsb2dsIn0.jpg?class=squareMedium" alt="Reprisage visible" loading="lazy"/></a>
+        </div>
+        <button type="button" class="carousel-btn next" aria-label="Publications suivantes">&#8250;</button>
+    </div>
+    <p class="insta-lien"><a class="lien" href="https://www.instagram.com/virginie_reparation/" target="_blank" rel="noopener">@virginie_reparation</a></p>
+</div>
+    13 rue Santeuil, Paris 5 · virginie@bobopatch.fr · 06 52 79 34 75
 </footer>
+<script>
+document.querySelectorAll(".carousel").forEach(function (c) {
+    var track = c.querySelector(".carousel-track");
+    function pas() { return track.clientWidth * 0.8; }
+    c.querySelector(".prev").addEventListener("click", function () { track.scrollBy({ left: -pas(), behavior: "smooth" }); });
+    c.querySelector(".next").addEventListener("click", function () { track.scrollBy({ left: pas(), behavior: "smooth" }); });
+});
+</script>
 </body>
 </html>
