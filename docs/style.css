@@ -175,6 +175,8 @@ a.workshop { display: block; transition: box-shadow .2s, transform .2s; }
 a.workshop:hover { box-shadow: 0 6px 20px #2b1b4a22; transform: translateY(-2px); }
 
 /* Atelier avec photo */
-a.workshop.avec-photo { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: center; }
+.workshop.avec-photo { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: center; }
 .workshop.avec-photo img { width: 100%; height: auto; display: block; border-radius: 14px; }
-@media (max-width: 800px) { a.workshop.avec-photo { grid-template-columns: 1fr; } }
+@media (max-width: 800px) { .workshop.avec-photo { grid-template-columns: 1fr; } }
+
+#wecandoo-widget { grid-column: 1 / -1; border: 0; margin-top: .5rem; }
