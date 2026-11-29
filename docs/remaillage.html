@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Manrope:ital,wght@0,300;0,400;0,800;1,400&display=swap" rel="stylesheet">
     <title>Réparation et remaillage - Bobo Patch</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <header class="site">
@@ -21,20 +21,72 @@
 <section class="section">
     <div class="split">
         <div>
-            <h2>Réparation discrète ou fantaisie</h2>
-            <p class="justify">Si vous souhaitez une réparation très peu visible, suivant le type de
-                vêtement, je peux vous proposer : reprisage machine ou main avec fil
-                coordonné, pose de patch ton sur ton, remaillage avec la laine du pull...</p>
-            <p class="justify">Team créatif·ve, je vous propose des patchs de couleur, des broderies
-                façon sashiko, des reprisages à motifs...</p>
+            <h2>Remaillage</h2>
+            <p class="justify">Le remaillage est une technique de réparation des tricots : au lieu de
+                recoudre ou de rapiécer, on reconstitue la maille elle-même, rang après rang, à
+                l'aiguille très fine ou au crochet, avec le fil du vêtement quand c'est possible.</p>
+            <p class="justify">Accroc, trou de mite, maille filée : la réparation retrouve le sens et la
+                texture du tricot et se fait presque oublier. C'est la solution idéale pour les
+                pulls en laine, cachemire ou mérinos auxquels vous tenez.</p>
+            <p class="justify">Selon la finesse de la maille, le résultat est plus ou moins invisible :
+                découvrez ci-dessous quelques exemples avant et après.</p>
         </div>
-        <img src="img/reparation-invisible.jpg" alt="Exemple de réparation discrète"/>
+        <img src="img/patch-maille.jpg" alt="Patch en maille sur le coude d'un pull" style="object-position: center 40%"/>
     </div>
-    <a class="btn" href="index.html#contact">Demander un devis</a>
+    <h2 class="galerie-titre">Avant / après</h2>
+    <p class="galerie-aide">Faites glisser le curseur pour comparer.</p>
+    <div class="galerie">
+        <figure class="avant-apres">
+            <div class="compare" style="--pos:50%">
+                <img src="img/remaillage/pull-noir-apres.jpg" alt="Pull zippé noir, après" loading="lazy"/>
+                <img class="avant" src="img/remaillage/pull-noir-avant.jpg" alt="Pull zippé noir, avant" loading="lazy"/>
+                <span class="tag t-avant">Avant</span><span class="tag t-apres">Après</span>
+                <i class="poignee"></i>
+                <input type="range" min="0" max="100" value="50" aria-label="Comparer avant et après : Pull zippé noir"/>
+            </div>
+            <figcaption>Pull zippé en laine noire</figcaption>
+        </figure>
+        <figure class="avant-apres">
+            <div class="compare" style="--pos:50%">
+                <img src="img/remaillage/pull-bordeaux-apres.jpg" alt="Pull bordeaux, après" loading="lazy"/>
+                <img class="avant" src="img/remaillage/pull-bordeaux-avant.jpg" alt="Pull bordeaux, avant" loading="lazy"/>
+                <span class="tag t-avant">Avant</span><span class="tag t-apres">Après</span>
+                <i class="poignee"></i>
+                <input type="range" min="0" max="100" value="50" aria-label="Comparer avant et après : Pull bordeaux"/>
+            </div>
+            <figcaption>Pull bordeaux, maille moyenne</figcaption>
+        </figure>
+        <figure class="avant-apres">
+            <div class="compare" style="--pos:50%">
+                <img src="img/remaillage/pull-bleu-apres.jpg" alt="Pull bleu, après" loading="lazy"/>
+                <img class="avant" src="img/remaillage/pull-bleu-avant.jpg" alt="Pull bleu, avant" loading="lazy"/>
+                <span class="tag t-avant">Avant</span><span class="tag t-apres">Après</span>
+                <i class="poignee"></i>
+                <input type="range" min="0" max="100" value="50" aria-label="Comparer avant et après : Pull bleu"/>
+            </div>
+            <figcaption>Pull bleu en laine fine</figcaption>
+        </figure>
+        <figure class="avant-apres">
+            <div class="compare" style="--pos:50%">
+                <img src="img/remaillage/pull-fin-apres.jpg" alt="Pull en maille très fine, après" loading="lazy"/>
+                <img class="avant" src="img/remaillage/pull-fin-avant.jpg" alt="Pull en maille très fine, avant" loading="lazy"/>
+                <span class="tag t-avant">Avant</span><span class="tag t-apres">Après</span>
+                <i class="poignee"></i>
+                <input type="range" min="0" max="100" value="50" aria-label="Comparer avant et après : Pull en maille très fine"/>
+            </div>
+            <figcaption>Pull en maille très fine</figcaption>
+        </figure>
+    </div>
+    <a class="btn centre" href="index.html#contact">Demander un devis</a>
 </section>
 <footer class="site">
     13 rue Santeuil, Paris 5 · virginie@bobopatch.fr · 06 52 79 34 75 ·
     <a href="https://www.instagram.com/virginie_reparation/" target="_blank" rel="noopener">@virginie_reparation</a>
 </footer>
+<script>
+document.querySelectorAll(".compare input").forEach(function(i){
+    i.addEventListener("input",function(){i.parentNode.style.setProperty("--pos",i.value+"%");});
+});
+</script>
 </body>
 </html>
