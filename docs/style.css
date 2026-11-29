@@ -161,3 +161,20 @@ footer.site a { font-weight: 800; }
 .mosaique figure { margin: 0 0 .8rem; break-inside: avoid; overflow: hidden; border-radius: 20px; }
 .mosaique img { width: 100%; height: auto; display: block; }
 @media (max-width: 800px) { .mosaique { columns: 2; } }
+
+/* Photos des ateliers */
+.photos-ateliers { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; margin: 2rem 0 3rem; }
+.photos-ateliers figure { margin: 0; }
+.photos-ateliers img { width: 100%; height: auto; display: block; border-radius: 20px; }
+@media (max-width: 800px) { .photos-ateliers { grid-template-columns: 1fr; } }
+
+/* Liens dans le texte */
+.lien { color: var(--lilas-fonce); text-decoration: underline; font-weight: 800; }
+a.workshop:hover .lien { color: var(--encre); }
+a.workshop { display: block; transition: box-shadow .2s, transform .2s; }
+a.workshop:hover { box-shadow: 0 6px 20px #2b1b4a22; transform: translateY(-2px); }
+
+/* Atelier avec photo */
+a.workshop.avec-photo { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: center; }
+.workshop.avec-photo img { width: 100%; height: auto; display: block; border-radius: 14px; }
+@media (max-width: 800px) { a.workshop.avec-photo { grid-template-columns: 1fr; } }
